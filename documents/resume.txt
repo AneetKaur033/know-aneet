@@ -1,0 +1,58 @@
+ANEET KAUR
+aneetkaur0906@gmail.com | 0407 886 162 | LinkedIn
+
+CAREER OBJECTIVE
+Final-year UTS IT student (GPA 6.8/7.0, Dean's List 2025) with hands-on machine learning engineering experience: building, fine-tuning, and rigorously evaluating deep learning models in production perception pipelines at MW Autonomous Systems. Comfortable running systematic, metrics-driven experimentation across model configurations and translating results into deployment decisions. Seeking to apply this evaluation-first engineering mindset to agentic AI and LLM-powered systems.
+
+EDUCATION
+Bachelor of Information Technology, July 2023 to August 2026 (expected)
+University of Technology Sydney
+Major: Data Analytics. Sub-majors: Cybersecurity & Networking, Enterprise System Development. GPA 6.8/7.0. High Distinction average: top academic tier at UTS.
+Dean's List 2025: awarded to fewer than 5% of students for Outstanding Academic Achievement.
+Vice-Chancellor Recognition for Student Contribution. UTS Soul Award (104.5 hours of verified social impact).
+
+RELEVANT EXPERIENCE
+Python & AI Software Engineer Intern, January 2026 to Present
+MW Autonomous Systems, Sydney
+Built and ran an automated experimentation pipeline across 12 training configurations (learning rate by loss function), scripting the training, logging and evaluation loop to identify the strongest clarity vs latency tradeoff for real time drone deployment.
+Developed and fine-tuned a deep learning based low-light image restoration model across 3 datasets (public low-light benchmarks and internal drone footage), achieving a 5.2 dB PSNR gain and 25% relative SSIM improvement over raw low-light/zero-light input.
+Engineered the integration of the trained model into the autonomous platform's live perception pipeline, building the interface between model output and the downstream object detection system and lifting detection accuracy (mAP) by 15% on enhanced vs raw footage.
+Wrote and maintained Python tooling for the training and evaluation workflow, and contributed to code reviews, debugging, and technical documentation within a cross-functional autonomous systems engineering team.
+
+Peer Networker, February 2024 to August 2025
+University of Technology Sydney
+Served as a primary point of contact for 200+ commencing students, guiding campus tours, staffing information desks, and supporting a high-anxiety transition period.
+Created social media content to promote the Peer Network program, increasing student awareness and participation in the subsequent intake.
+
+Academic Tutor, March 2021 to June 2023
+India
+Delivered 2+ years of instruction to groups of 5 to 10 primary and high school students in Mathematics, Science, and introductory programming.
+Tracked individual student progress across sessions and adapted teaching methods to each learner's style: a habit directly transferable to explaining technical solutions in team environments.
+
+RELEVANT PROJECTS
+Spam Classifier: Logistic Regression from Scratch (GitHub)
+Built a spam email classifier using pure NumPy (no sklearn) on the Spambase dataset (4,601 emails, 57 features), achieving 90.45% test accuracy.
+Implemented and compared 5 logistic regression variants from scratch: single-feature, multivariate, L1, L2, and L2 with grid-search tuning, demonstrating fundamentals-level understanding beyond library usage.
+
+Hybrid Movie Recommendation System with Graph-Based User Analysis
+Implemented and evaluated three recommendation approaches (collaborative filtering, SVD matrix factorisation, content-based filtering) on the MovieLens 100k dataset, then combined them into a weighted hybrid model, systematically tuning weights to improve test RMSE from 1.04 to 0.86.
+Constructed a 943-node user similarity graph in NetworkX and applied Louvain community detection to uncover taste-based clusters, extending the recommender with a network-analysis perspective.
+
+FuelFinderNSW (Live Link)
+Built a live petrol price comparison web app for NSW using the NSW Government FuelCheck API, displaying real time prices across 2,500+ stations.
+Implemented OAuth 2.0 authentication flow and a Vercel serverless proxy to securely handle API credentials and resolve CORS restrictions.
+Developed a price drop alert system using Supabase (PostgreSQL) for data persistence, Resend for transactional email, and cron-job.org for scheduled price checks every 30 minutes.
+Built a fill cost calculator that calculates exact dollar cost to fill up based on tank size and current fuel level.
+Deployed on Vercel with CI/CD via GitHub.
+
+SKILLS
+Programming & Data: Python, SQL, Java, JavaScript, C++, NumPy, REST APIs, Statistical Analysis, Data Wrangling, Data Visualisation.
+ML & Engineering Practice: Model fine-tuning, PyTorch/TensorFlow, OpenCV, systematic experimentation, quantitative evaluation (PSNR, SSIM, mAP), OOP, Data Structures & Algorithms, Agile/Scrum, ETL.
+Data & BI Tools: Power BI, Tableau, Excel, KNIME.
+Platforms & Infrastructure: Git, GitHub, Linux, VS Code, Vercel, MongoDB, MySQL, AWS (in progress).
+Web: HTML/CSS, Node.js, React, Swift.
+
+RELEVANT CERTIFICATES
+AWS Certified Cloud Practitioner, In Progress (cloud architecture, IAM, EC2, S3, shared responsibility model).
+Career Essentials in Cybersecurity, Microsoft & LinkedIn (Dec 2025): threat management, defensive controls, security awareness.
+UTS WIL to Work Credential: professional identity, Australian workplace culture, remote collaboration.
